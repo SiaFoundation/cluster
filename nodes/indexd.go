@@ -32,6 +32,7 @@ import (
 	"go.sia.tech/indexd/pins"
 	"go.sia.tech/indexd/sharing"
 	"go.sia.tech/indexd/slabs"
+	"go.sia.tech/indexd/spaces"
 	"go.sia.tech/indexd/subscriber"
 	"go.sia.tech/jape"
 	"go.uber.org/zap"
@@ -233,6 +234,8 @@ func (m *Manager) StartIndexd(ctx context.Context, sk types.PrivateKey, pgPort i
 	}
 	defer sm.Close()
 
+	spacesMgr := spaces.NewManager(store)
+
 	// start admin API
 	adminHandler := jape.BasicAuth(password)(admin.NewAPI(cm, am, contractsMgr, hm, pm, slabsMgr, sub, s, wm, alerter,
 		admin.WithDebug(),
@@ -263,7 +266,7 @@ func (m *Manager) StartIndexd(ctx context.Context, sk types.PrivateKey, pgPort i
 	// start app API
 	appAPIAddr := fmt.Sprintf("http://%s", appListener.Addr().String())
 	appHandler, err := app.NewAPI(appAPIAddr, hm, am, contractsMgr, slabsMgr,
-		sm, app.WithLogger(log.Named("api.app")))
+		sm, spacesMgr, app.WithLogger(log.Named("api.app")))
 	if err != nil {
 		return fmt.Errorf("failed to create app API: %w", err)
 	}
