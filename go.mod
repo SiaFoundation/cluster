@@ -7,7 +7,7 @@ require (
 	go.sia.tech/core v0.21.9
 	go.sia.tech/coreutils v0.25.4
 	go.sia.tech/explored v0.4.7
-	go.sia.tech/hostd/v2 v2.12.2
+	go.sia.tech/hostd/v2 v2.13.0
 	go.sia.tech/indexd v0.6.5
 	go.sia.tech/jape v0.14.4
 	go.sia.tech/renterd/v2 v2.9.6
