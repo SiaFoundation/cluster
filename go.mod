@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/fergusstrange/embedded-postgres v1.34.0
-	go.sia.tech/core v0.22.0
+	go.sia.tech/core v0.22.1
 	go.sia.tech/coreutils v0.25.5
 	go.sia.tech/explored v1.0.0-beta.1.0.20261208171025-e3da64606bcc
 	go.sia.tech/hostd/v2 v2.13.1-0.20261208120857-471ed611514d
