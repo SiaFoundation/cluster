@@ -5,11 +5,11 @@ go 1.27.0
 require (
 	github.com/fergusstrange/embedded-postgres v1.34.0
 	go.sia.tech/core v0.22.1
-	go.sia.tech/coreutils v0.25.5
+	go.sia.tech/coreutils v0.25.6
 	go.sia.tech/explored v1.0.0-beta.1.0.20261208171025-e3da64606bcc
 	go.sia.tech/hostd/v2 v2.13.1-0.20261208120857-471ed611514d
 	go.sia.tech/indexd v0.6.6-0.20261208165423-94744e2dade5
-	go.sia.tech/jape v0.14.4
+	go.sia.tech/jape v0.14.5
 	go.sia.tech/renterd/v2 v2.9.7-0.20261208155850-33998def8b9d
 	go.sia.tech/walletd/v2 v2.16.2-0.20261203164959-91ee5ec1e691
 	go.uber.org/zap v1.28.0
@@ -20,8 +20,8 @@ require (
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/aws/aws-sdk-go v1.55.8 // indirect
 	github.com/bytedance/gopkg v0.1.3 // indirect
-	github.com/bytedance/sonic v1.15.4 // indirect
-	github.com/bytedance/sonic/loader v0.5.2 // indirect
+	github.com/bytedance/sonic v1.16.0 // indirect
+	github.com/bytedance/sonic/loader v0.5.3 // indirect
 	github.com/cloudflare/cloudflare-go v0.119.0 // indirect
 	github.com/cloudwego/base64x v0.1.6 // indirect
 	github.com/dunglas/httpsfv v1.1.1 // indirect
@@ -37,7 +37,7 @@ require (
 	github.com/jackc/puddle/v2 v2.2.3 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/julienschmidt/httprouter v1.3.0 // indirect
-	github.com/klauspost/compress v1.20.1 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/klauspost/cpuid/v2 v2.3.0 // indirect
 	github.com/klauspost/reedsolomon v1.14.2 // indirect
 	github.com/lib/pq v1.10.9 // indirect
@@ -54,7 +54,7 @@ require (
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	github.com/xi2/xz v0.0.0-20171230120015-48954b6210f8 // indirect
-	go.etcd.io/bbolt v1.5.0 // indirect
+	go.etcd.io/bbolt v1.5.1 // indirect
 	go.sia.tech/gofakes3 v0.0.5 // indirect
 	go.sia.tech/mux v1.5.5 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
@@ -63,7 +63,7 @@ require (
 	golang.org/x/exp v0.0.0-20250606033433-dcc06ee1d476 // indirect
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
