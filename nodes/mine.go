@@ -24,7 +24,7 @@ func mineBlock(ctx context.Context, cm *chain.Manager, addr types.Address) (type
 		}},
 	}
 
-	if cs.Index.Height >= cs.Network.HardforkV2.AllowHeight {
+	if cs.Index.Height+1 >= cs.Network.HardforkV2.AllowHeight {
 		b.V2 = &types.V2BlockData{
 			Height: cs.Index.Height + 1,
 		}
