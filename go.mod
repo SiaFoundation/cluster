@@ -4,14 +4,14 @@ go 1.27.0
 
 require (
 	github.com/fergusstrange/embedded-postgres v1.34.0
-	go.sia.tech/core v0.22.1
-	go.sia.tech/coreutils v0.25.6
+	go.sia.tech/core v0.22.2
+	go.sia.tech/coreutils v0.25.7
 	go.sia.tech/explored v1.0.0-beta.1.0.20261208171025-e3da64606bcc
 	go.sia.tech/hostd/v2 v2.13.1-0.20261208120857-471ed611514d
 	go.sia.tech/indexd v0.6.6-0.20261208165423-94744e2dade5
 	go.sia.tech/jape v0.14.5
 	go.sia.tech/renterd/v2 v2.9.7-0.20261208155850-33998def8b9d
-	go.sia.tech/walletd/v2 v2.16.2-0.20261203164959-91ee5ec1e691
+	go.sia.tech/walletd/v2 v2.16.2
 	go.uber.org/zap v1.28.0
 	lukechampine.com/frand v1.5.1
 )
@@ -41,7 +41,7 @@ require (
 	github.com/klauspost/cpuid/v2 v2.3.0 // indirect
 	github.com/klauspost/reedsolomon v1.14.2 // indirect
 	github.com/lib/pq v1.10.9 // indirect
-	github.com/mattn/go-sqlite3 v1.14.53 // indirect
+	github.com/mattn/go-sqlite3 v1.14.54 // indirect
 	github.com/montanaflynn/stats v0.15.0 // indirect
 	github.com/oschwald/geoip2-golang v1.13.0 // indirect
 	github.com/oschwald/maxminddb-golang v1.13.1 // indirect
@@ -61,11 +61,11 @@ require (
 	golang.org/x/arch v0.0.0-20210923205945-b76863e36670 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/exp v0.0.0-20250606033433-dcc06ee1d476 // indirect
-	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
-	golang.org/x/tools v0.53.0 // indirect
+	golang.org/x/tools v0.54.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
